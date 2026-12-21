@@ -74,6 +74,8 @@ One platform with two apps sharing a real-time database. Citizens use the mobile
 
 ---
 
-> **Source code is private.** For hiring or academic review, code access is available on request: DM [@cedarcode.lb](https://instagram.com/cedarcode.lb) or visit [cedarcodesite.com](https://cedarcodesite.com).
+> **Source code is private.** For hiring or academic review, code access is available on request: DM [@codewithaliii](https://instagram.com/codewithaliii).
 
-© 2026 Ali Khalifeh. All rights reserved.
+Built by **Ali Ibrahim Khalifeh** · [@codewithaliii](https://instagram.com/codewithaliii)
+
+© 2026 Ali Ibrahim Khalifeh. All rights reserved.
